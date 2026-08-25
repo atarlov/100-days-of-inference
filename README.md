@@ -187,6 +187,10 @@ Build something real.
 
 ---
 
+## Edge agent
+
+[t-display-s3-agent/](./t-display-s3-agent/) — LILYGO T-Display-S3 firmware that calls an OpenAI-compatible inference API (vLLM on spark-01) and shows short replies on the 170×320 panel.
+
 ## Setup
 
 **Hardware:** Two NVIDIA DGX Sparks (spark-01: `192.168.1.76`, spark-02: `192.168.1.77`)
